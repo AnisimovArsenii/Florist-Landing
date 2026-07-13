@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Florea — авторские букеты и цветочные композиции для важных моментов жизни." />
+    <title>Florea — студия цветов</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23062018'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='40' fill='%23d8a35a'%3E✥%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner page-width">
+        <a class="brand" href="#top" aria-label="Florea — на главную">
+          <span class="brand-mark" aria-hidden="true">✥</span>
+          <span><strong>FLOREA</strong><small>СТУДИЯ ЦВЕТОВ</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#catalog">Каталог</a><a href="#occasions">Поводы</a><a href="#delivery">Доставка</a>
+          <a href="#subscription">Подписка</a><a href="#wedding">Свадьбы</a><a href="#about">О нас</a><a href="#contacts">Контакты</a>
+        </nav>
+        <div class="header-phone"><a href="tel:+78001234567">8 (800) 123-45-67</a><small>Ежедневно с 9:00 до 21:00</small></div>
+        <a class="outline-button header-order" href="#order">Заказать букет</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="page-width hero-inner">
+          <div class="hero-copy">
+            <h1>ЦВЕТЫ,<span>которые говорят<br />за вас</span></h1>
+            <p>Авторские букеты и композиции<br />для важных моментов жизни</p>
+            <div class="hero-actions">
+              <a class="gold-button" href="#catalog">Выбрать букет</a>
+              <button class="video-button" type="button" aria-label="Смотреть видео о студии"><span class="play">▶</span><span>Смотреть видео<br />о нашей студии</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="content page-width">
+        <section class="dark-panel catalog" id="catalog">
+          <div class="section-heading"><h2>КАТАЛОГ БУКЕТОВ</h2><a href="#gallery">Смотреть все букеты <span>→</span></a></div>
+          <div class="product-grid">
+            <article class="product-card"><img src="./assets/product-white.jpg" alt="Белый букет" /><div class="product-info"><h3>Белая нежность</h3><div><strong>5 490 ₽</strong><button type="button" aria-label="Добавить Белая нежность в корзину">🛒</button></div></div></article>
+            <article class="product-card"><img src="./assets/product-red.jpg" alt="Букет красных роз" /><div class="product-info"><h3>Страстный акцент</h3><div><strong>6 990 ₽</strong><button type="button" aria-label="Добавить Страстный акцент в корзину">🛒</button></div></div></article>
+            <article class="product-card"><img src="./assets/product-pink.jpg" alt="Пудровый букет" /><div class="product-info"><h3>Пудровый шик</h3><div><strong>5 990 ₽</strong><button type="button" aria-label="Добавить Пудровый шик в корзину">🛒</button></div></div></article>
+            <article class="product-card"><img src="./assets/product-spring.jpg" alt="Весенний букет" /><div class="product-info"><h3>Весеннее настроение</h3><div><strong>4 990 ₽</strong><button type="button" aria-label="Добавить Весеннее настроение в корзину">🛒</button></div></div></article>
+            <article class="product-card"><img src="./assets/product-forest.jpg" alt="Бело-зеленый букет" /><div class="product-info"><h3>Лесная симфония</h3><div><strong>5 490 ₽</strong><button type="button" aria-label="Добавить Лесная симфония в корзину">🛒</button></div></div></article>
+          </div>
+        </section>
+
+        <section class="light-panel finder" id="occasions">
+          <div class="finder-copy">
+            <h2>ПОДБЕРЕМ БУКЕТ<span>под повод и бюджет</span></h2>
+            <p>Расскажите о событии — мы соберем идеальный букет, который подчеркнет ваши чувства.</p>
+            <div class="finder-tabs" role="tablist" aria-label="Способ подбора букета">
+              <button class="active" type="button" role="tab" aria-selected="true" aria-controls="finder-occasion" data-finder-tab="occasion">По поводу</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="finder-budget" data-finder-tab="budget">По бюджету</button>
+            </div>
+          </div>
+          <div class="finder-panels">
+            <div class="finder-panel occasion-panel active" id="finder-occasion" role="tabpanel" data-finder-panel="occasion">
+              <div class="occasion-grid">
+                <button type="button"><span>♔</span>День рождения</button><button type="button"><span>♡</span>Свидание</button><button type="button"><span>♕</span>Юбилей</button><button type="button"><span>❀</span>Спасибо</button><button type="button"><span>⌇</span>Извинения</button><button type="button"><span>⌘</span>Другое</button>
+              </div>
+            </div>
+            <div class="finder-panel budget-panel" id="finder-budget" role="tabpanel" data-finder-panel="budget" hidden>
+              <div class="budget-grid" aria-label="Выбор бюджета">
+                <button class="active" type="button" data-budget-title="Весеннее настроение" data-budget-price="до 5 000 ₽" data-budget-text="Легкий сезонный букет для знака внимания, комплимента или теплого сообщения без лишней торжественности." data-budget-image="./assets/product-spring.jpg"><span>до</span><strong>5 000 ₽</strong><small>нежный комплимент</small></button>
+                <button type="button" data-budget-title="Белая нежность" data-budget-price="5 000–6 000 ₽" data-budget-text="Воздушная бело-зеленая композиция, которая выглядит благородно и подходит почти к любому поводу." data-budget-image="./assets/product-white.jpg"><span>от</span><strong>5 000 ₽</strong><small>классика студии</small></button>
+                <button type="button" data-budget-title="Пудровый шик" data-budget-price="6 000–7 000 ₽" data-budget-text="Пудровые розы и фактурная зелень для романтичного подарка с выразительным, но мягким настроением." data-budget-image="./assets/product-pink.jpg"><span>от</span><strong>6 000 ₽</strong><small>пышный жест</small></button>
+                <button type="button" data-budget-title="Страстный акцент" data-budget-price="от 7 000 ₽" data-budget-text="Глубокие красные оттенки и насыщенная сборка для случая, где букет должен звучать особенно ярко." data-budget-image="./assets/product-red.jpg"><span>от</span><strong>7 000 ₽</strong><small>вау-эффект</small></button>
+              </div>
+              <article class="budget-result" aria-live="polite">
+                <img src="./assets/product-spring.jpg" alt="Рекомендованный букет по бюджету" />
+                <div>
+                  <p>Рекомендуем</p>
+                  <h3>Весеннее настроение</h3>
+                  <span>до 5 000 ₽</span>
+                  <small>Легкий сезонный букет для знака внимания, комплимента или теплого сообщения без лишней торжественности.</small>
+                  <a href="#order">Заказать</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="dark-panel delivery" id="delivery">
+          <h2>ДОСТАВКА<span>по Москве и области</span></h2>
+          <div class="delivery-features"><div><b>◷</b><p><strong>Быстрая доставка</strong><span>от 90 минут</span></p></div><div><b>▱</b><p><strong>Бережная доставка</strong><span>в специальной упаковке</span></p></div><div><b>□</b><p><strong>Бесплатная доставка</strong><span>от 7 000 ₽</span></p></div><div><b>⌖</b><p><strong>Доставка 24/7</strong><span>в удобное время</span></p></div></div>
+        </section>
+
+        <section class="dark-panel subscription" id="subscription">
+          <img src="./assets/subscription.jpg" alt="Букет и фирменные коробки Florea" />
+          <div class="subscription-copy"><p class="eyebrow">ПОДПИСКА НА ЦВЕТЫ</p><h2>Цветы, которые<br />становятся привычкой</h2><p>Регулярная доставка свежих букетов<br />для дома, офиса или близких.</p><div class="subscription-points"><span><b>❀</b>Свежие цветы<br />каждую неделю<br />или месяц</span><span><b>✣</b>Гибкие тарифы<br />от 1 месяца<br />до года</span><span><b>◉</b>Пауза или отмена<br />в любой момент</span></div><a class="gold-button" href="#order">Выбрать подписку</a></div>
+        </section>
+
+        <section class="light-panel wedding" id="wedding">
+          <div class="wedding-copy"><p class="eyebrow">СВАДЕБНАЯ ФЛОРИСТИКА</p><h2>Создаем атмосферу<br />вашего счастья</h2><p>Оформление свадьбы «под ключ» — от букета невесты до декора площадки. Индивидуальный подход и безупречный вкус в каждой детали.</p><a class="green-button" href="#order">Подробнее</a></div>
+          <div class="wedding-gallery"><img src="./assets/wedding-bride.jpg" alt="Букет невесты" /><img src="./assets/wedding-table.jpg" alt="Свадебная сервировка" /><img src="./assets/wedding-arch.jpg" alt="Свадебная цветочная арка" /><img src="./assets/wedding-bride.jpg" alt="Невеста с букетом" /></div>
+        </section>
+
+        <section class="dark-panel gallery" id="gallery">
+          <div class="section-heading"><h2>ГАЛЕРЕЯ РАБОТ</h2><a href="#order">Смотреть все работы <span>→</span></a></div>
+          <div class="gallery-grid"><img src="./assets/gallery-box.jpg" alt="Композиция в шляпной коробке" /><img src="./assets/gallery-pink.jpg" alt="Розовый букет" /><img src="./assets/gallery-red.jpg" alt="Бордовый букет" /><img src="./assets/gallery-white.jpg" alt="Белая композиция" /><img src="./assets/gallery-hatbox.jpg" alt="Розы в коробке" /><img src="./assets/gallery-candles.jpg" alt="Свадебная композиция со свечами" /></div>
+        </section>
+
+        <section class="light-panel quick-order" id="order">
+          <div class="order-copy"><p class="eyebrow">БЫСТРЫЙ ЗАКАЗ</p><h2>Оставьте заявку —<br />мы свяжемся с вами<br />и соберем идеальный букет</h2><div class="order-benefits"><span>◷ <small>Отвечаем быстро<br />в течение 15 минут</small></span><span>♧ <small>Консультация флориста<br />и подбор букета бесплатно</small></span></div></div>
+          <form class="order-form" action="#" novalidate><div class="form-row"><label><span>Ваше имя</span><input type="text" name="name" placeholder="Ваше имя" /></label><label><span>Телефон</span><input type="tel" name="phone" placeholder="Телефон" /></label><label><span>Повод</span><select name="occasion"><option>Повод</option><option>День рождения</option><option>Свидание</option><option>Другое</option></select></label></div><label class="comment"><span>Комментарий к заказу</span><textarea name="comment" placeholder="Комментарий к заказу"></textarea></label><div class="form-footer"><label class="consent"><input type="checkbox" /> <span>Я согласен(а) на <u>обработку персональных данных</u></span></label><button class="green-button" type="submit">Отправить заявку</button></div></form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="footer-inner page-width">
+        <div class="footer-brand" id="about"><a class="brand" href="#top"><span class="brand-mark">✥</span><span><strong>FLOREA</strong><small>СТУДИЯ ЦВЕТОВ</small></span></a><p>Авторские букеты и композиции<br />для важных моментов.</p><div class="socials"><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="ВКонтакте">VK</a><a href="#" aria-label="Telegram">➤</a></div></div>
+        <div class="footer-col"><h3>КАТАЛОГ</h3><a href="#catalog">Букеты</a><a href="#gallery">Композиции</a><a href="#subscription">Цветы в коробках</a><a href="#catalog">Монобукеты</a></div>
+        <div class="footer-col"><h3>ИНФОРМАЦИЯ</h3><a href="#delivery">Доставка и оплата</a><a href="#">Возврат и обмен</a><a href="#">Уход за цветами</a><a href="#">Вопросы и ответы</a></div>
+        <div class="footer-col"><h3>О НАС</h3><a href="#about">О студии</a><a href="#gallery">Наши работы</a><a href="#">Отзывы</a><a href="#contacts">Контакты</a></div>
+        <div class="footer-col contacts"><h3>КОНТАКТЫ</h3><a href="tel:+78001234567">8 (800) 123-45-67</a><a href="mailto:info@florea.ru">info@florea.ru</a><span>г. Москва, ул. Цветочная, 17</span><span>Ежедневно с 9:00 до 21:00</span></div>
+        <div class="footer-flower" aria-hidden="true">❀</div>
+      </div>
+      <div class="footer-bottom page-width"><span>© 2026 Florea — Студия цветов</span><a href="#">Политика конфиденциальности</a></div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
